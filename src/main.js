@@ -1029,7 +1029,7 @@ function buildCar(color) {
 }
 
 /* --- your car models (cars/car1..car10.glb): paint colour is applied per car --- */
-const CAR_FILES = Array.from({ length: 10 }, (_, i) => `/models/cars/car${i + 1}.glb`);
+const CAR_FILES = Array.from({ length: 10 }, (_, i) => `./models/cars/car${i + 1}.glb`);
 const CAR_HP = 10;                          // pistol bullets needed to blow up a car
 function makeCar(gltfs, i) {
   const model = gltfs[i % gltfs.length].scene.clone(true);
