@@ -6,18 +6,18 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 export const BIKE_DEFS = [
-  { id: 'ducati', name: 'Ducati V4 R', file: '/models/bikes/ducati.glb', rotY: Math.PI / 2, length: 2.05,
+  { id: 'ducati', name: 'Ducati V4 R', file: './models/bikes/ducati.glb', rotY: Math.PI / 2, length: 2.05,
     seat: [0, 0.92, -0.40], bars: [0.30, 0.97, 0.45], pegs: [0.26, 0.38, -0.30], lean: 0.55,
     maxSpeed: 31, accel: 18, turn: 2.5 },
-  { id: 'harley', name: 'Harley Custom', file: '/models/bikes/harley.glb', rotY: Math.PI, length: 2.25,
+  { id: 'harley', name: 'Harley Custom', file: './models/bikes/harley.glb', rotY: Math.PI, length: 2.25,
     seat: [0, 0.86, -0.38], bars: [0.40, 1.02, 0.33], pegs: [0.28, 0.36, 0.10], lean: 0.12,
     wheelHints: [{ front: true, z: 0.795, y: 0.33, R: 0.33 }, { front: false, z: -0.795, y: 0.33, R: 0.33 }],
     maxSpeed: 24, accel: 14, turn: 2.2 },
-  { id: 'sports', name: 'Sport Bike', file: '/models/bikes/sports.glb', rotY: 0, length: 2.1,
+  { id: 'sports', name: 'Sport Bike', file: './models/bikes/sports.glb', rotY: 0, length: 2.1,
     seat: [0, 0.93, -0.38], bars: [0.33, 1.0, 0.55], pegs: [0.28, 0.40, -0.28], lean: 0.55,
     wheelHints: [{ front: true, z: 0.735, y: 0.32, R: 0.315 }, { front: false, z: -0.715, y: 0.32, R: 0.315 }],
     maxSpeed: 30, accel: 17, turn: 2.5 },
-  { id: 'suzuki', name: 'Suzuki GSX 750', file: '/models/bikes/suzuki.glb', rotY: Math.PI, length: 2.1,
+  { id: 'suzuki', name: 'Suzuki GSX 750', file: './models/bikes/suzuki.glb', rotY: Math.PI, length: 2.1,
     seat: [0, 0.88, -0.30], bars: [0.36, 0.96, 0.47], pegs: [0.30, 0.40, -0.25], lean: 0.5,
     maxSpeed: 28, accel: 16, turn: 2.4 },
 ];
