@@ -7,6 +7,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="theme-color" content="#0b0f1a" />
 <title>GTA</title>
+  <script type="importmap">
+{
+  "imports": {
+    "three": "./libs/three.module.js",
+    "three/examples/jsm/": "./libs/jsm/",
+    "three-mesh-bvh": "./libs/three-mesh-bvh.module.js"
+  }
+}
+</script>
 <!-- v30: start fetching the game code at once, so the model downloads can start sooner -->
 <link rel="modulepreload" href="./src/main.js">
 <link rel="modulepreload" href="./libs/three.module.js">
@@ -148,15 +157,7 @@
   <button type="button" id="sFull">Enter fullscreen</button>
   <div class="spNote">Settings are saved on this device.</div>
 </div>
-<script type="importmap">
-{
-  "imports": {
-    "three": "./libs/three.module.js",
-    "three/examples/jsm/": "./libs/jsm/",
-    "three-mesh-bvh": "./libs/three-mesh-bvh.module.js"
-  }
-}
-</script>
+
 <script type="module" src="./src/main.js"></script>
 <script>
   /* v30: remember the game files on this device, so the next visit loads almost at once */
