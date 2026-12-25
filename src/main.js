@@ -1484,21 +1484,21 @@ function updateBlood(dt) {
   const carsP = Promise.all(CAR_FILES.map((f) => loadGLB(f, 'Loading cars…').catch(() => null))).then((a) => a.filter(Boolean));
   const [carGltfs, city, man, sheruGltf, citizens, policeModel, policeCarModel, hospitalGltf, stationGltf, ambulanceModel, animRun, sheruWalkGltf, sheruRunGltf, crowdGltf, femaleRunGltf, femaleWalkGltf] = await Promise.all([
     carsP,
-    loadGLB('/models/city.glb', 'Loading city…'),
-    loadGLB('/models/man.glb', 'Loading characters…'),
+    loadGLB('./models/city.glb', 'Loading city…'),
+    loadGLB('./models/man.glb', 'Loading characters…'),
     loadGLB(STATIC_CHARS.sheru.file, 'Loading Sheru Bhai…'),
-    loadGLB('/models/npcs.glb', 'Loading citizens…'),
-    loadGLB('/models/police.glb', 'Loading police…').catch(() => null),
-    loadGLB('/models/police_car.glb', 'Loading police cars…').catch(() => null),
-    loadGLB('/models/hospital.glb', 'Loading hospital…').catch(() => null),
-    loadGLB('/models/police_station.glb', 'Loading police station…').catch(() => null),
-    loadGLB('/models/volkswagen_lt_ambulance.glb', 'Loading ambulance…').catch(() => null),
-    loadGLB('/models/anim-run.glb', 'Loading run animation…').catch(() => null),
-    loadGLB('/models/sheru-walk.glb', 'Loading Sheru Bhai walk animation…').catch(() => null),
-    loadGLB('/models/sheru-run.glb', 'Loading Sheru Bhai run animation…').catch(() => null),
-    loadGLB('/models/crowd.glb', 'Loading crowd…').catch(() => null),
-    loadGLB('/models/female-run.glb', 'Loading female run animation…').catch(() => null),     // v27: skinned female + her own run clip
-    loadGLB('/models/female-walk.glb', 'Loading female walk animation…').catch(() => null),   // v27: her walk clip
+    loadGLB('./models/npcs.glb', 'Loading citizens…'),
+    loadGLB('./models/police.glb', 'Loading police…').catch(() => null),
+    loadGLB('./models/police_car.glb', 'Loading police cars…').catch(() => null),
+    loadGLB('./models/hospital.glb', 'Loading hospital…').catch(() => null),
+    loadGLB('./models/police_station.glb', 'Loading police station…').catch(() => null),
+    loadGLB('./models/volkswagen_lt_ambulance.glb', 'Loading ambulance…').catch(() => null),
+    loadGLB('./models/anim-run.glb', 'Loading run animation…').catch(() => null),
+    loadGLB('./models/sheru-walk.glb', 'Loading Sheru Bhai walk animation…').catch(() => null),
+    loadGLB('./models/sheru-run.glb', 'Loading Sheru Bhai run animation…').catch(() => null),
+    loadGLB('./models/crowd.glb', 'Loading crowd…').catch(() => null),
+    loadGLB('./models/female-run.glb', 'Loading female run animation…').catch(() => null),     // v27: skinned female + her own run clip
+    loadGLB('./models/female-walk.glb', 'Loading female walk animation…').catch(() => null),   // v27: her walk clip
   ]);
   // v27: the female has her own clips: femaleRun = "Running" from female-run.glb, femaleWalk = "Walking_Woman" from female-walk.glb
   setLoadText('Building the city…'); await nextPaint();
