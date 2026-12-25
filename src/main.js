@@ -820,13 +820,13 @@ function rigGirl(gltf) {
 /* --- characters made from a STATIC model (Sheru Bhai, the new female): see rigstatic.js --- */
 const STATIC_CHARS = {
   // all numbers are in model units after the model is turned to face +Z and set on the floor
-  sheru: { file: '/models/sheru_bhai.glb', name: 'Sheru Bhai', rotY: -Math.PI / 2, height: 1.78,
+  sheru: { file: './models/sheru_bhai.glb', name: 'Sheru Bhai', rotY: -Math.PI / 2, height: 1.78,
     hip: 0.46, knee: 0.245, ankle: 0.05, hipX: 0.06, hipZ: -0.03, legFull: 0.40, legZero: 0.50, split: 0.012,
     shoulder: [0.115, 0.765, -0.05], armBlend: [0.10, 0.135], armBand: [0.72, 0.815], bakeArms: 1.2, lower: 0.2 },
   // v26: new female model (female.glb = "Free Fire female 11": black dress, bunny ears, headphones, white sandals).
   // Static A-pose model (no bones): rigstatic.js makes the 7-bone rig from the vertex positions.
   // rigStaticActor() binds her limbs to the Sheru Bhai walk / run clips, so she runs like Sheru Bhai.
-  female: { file: '/models/female.glb', name: 'Female', rotY: 0, height: 1.70,
+  female: { file: './models/female.glb', name: 'Female', rotY: 0, height: 1.70,
     hip: 4.05, knee: 2.45, ankle: 0.88, hipX: 0.44, hipZ: -0.02, legFull: 3.72, legZero: 4.55, split: 0.07,
     shoulder: [0.66, 6.66, -0.05], armBlend: [1.05, 1.35], bakeArms: 0.38, lower: 0.18 },
 };
