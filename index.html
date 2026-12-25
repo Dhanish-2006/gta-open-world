@@ -149,16 +149,18 @@
   <div class="spNote">Settings are saved on this device.</div>
 </div>
 <script type="importmap">
-{ "imports": {
-  "three": "/libs/three.module.js",
-  "three/examples/jsm/": "/libs/jsm/",
-  "three-mesh-bvh": "/libs/three-mesh-bvh.module.js"
-} }
+{
+  "imports": {
+    "three": "./libs/three.module.js",
+    "three/examples/jsm/": "./libs/jsm/",
+    "three-mesh-bvh": "./libs/three-mesh-bvh.module.js"
+  }
+}
 </script>
 <script type="module" src="./src/main.js"></script>
 <script>
   /* v30: remember the game files on this device, so the next visit loads almost at once */
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(function () {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(function () {});
 </script>
 </body>
 </html>
